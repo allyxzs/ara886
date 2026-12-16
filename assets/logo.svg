@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+<rect width="360" height="240" rx="18" fill="#101014"/>
+<line x1="30" y1="46" x2="330" y2="46" stroke="#9aa3ad" stroke-width="5"/>
+<line x1="30" y1="66" x2="330" y2="66" stroke="#9aa3ad" stroke-width="5"/>
+<path d="M30 46 L60 66 L90 46 L120 66 L150 46 L180 66 L210 46 L240 66 L270 46 L300 66 L330 46" fill="none" stroke="#6b747e" stroke-width="3"/>
+<polygon points="90,86 40,210 150,210" fill="#ffd9a0" fill-opacity="0.35"/>
+<polygon points="180,86 125,210 240,210" fill="#cfe4ff" fill-opacity="0.35"/>
+<polygon points="270,86 215,210 325,210" fill="#ff5a7a" fill-opacity="0.35"/>
+<g fill="#1c1c22" stroke="#9aa3ad" stroke-width="3">
+<rect x="72" y="62" width="36" height="26" rx="5"/><rect x="162" y="62" width="36" height="26" rx="5"/><rect x="252" y="62" width="36" height="26" rx="5"/></g>
+<circle cx="90" cy="82" r="7" fill="#ffd9a0"/><circle cx="180" cy="82" r="7" fill="#cfe4ff"/><circle cx="270" cy="82" r="7" fill="#ff5a7a"/>
+<rect x="20" y="210" width="320" height="10" fill="#8a6d4a"/>
+</svg>
