@@ -1,0 +1,167 @@
+{
+  "nome": "Noite de Estreia (demo)",
+  "palco": {
+    "largura_m": 10,
+    "profundidade_m": 7
+  },
+  "refletores": [
+    {
+      "nome": "F1",
+      "tipo": "fresnel",
+      "x_m": 1.5,
+      "y_m": -0.6,
+      "altura_m": 5.5,
+      "cor": "#ffd9a0",
+      "angulo_graus": 36,
+      "potencia_w": 1000,
+      "dimmer": 0.8,
+      "foco_x_m": 2.5,
+      "foco_y_m": 2.5
+    },
+    {
+      "nome": "F2",
+      "tipo": "fresnel",
+      "x_m": 5.0,
+      "y_m": -0.6,
+      "altura_m": 5.5,
+      "cor": "#fff3e0",
+      "angulo_graus": 36,
+      "potencia_w": 1000,
+      "dimmer": 0.9,
+      "foco_x_m": 5.0,
+      "foco_y_m": 3.0
+    },
+    {
+      "nome": "F3",
+      "tipo": "fresnel",
+      "x_m": 8.5,
+      "y_m": -0.6,
+      "altura_m": 5.5,
+      "cor": "#ffd9a0",
+      "angulo_graus": 36,
+      "potencia_w": 1000,
+      "dimmer": 0.8,
+      "foco_x_m": 7.5,
+      "foco_y_m": 2.5
+    },
+    {
+      "nome": "E1",
+      "tipo": "elipsoidal",
+      "x_m": 3.0,
+      "y_m": -0.6,
+      "altura_m": 6.0,
+      "cor": "#cfe4ff",
+      "angulo_graus": 26,
+      "potencia_w": 750,
+      "dimmer": 0.6,
+      "foco_x_m": 4.0,
+      "foco_y_m": 4.5
+    },
+    {
+      "nome": "E2",
+      "tipo": "elipsoidal",
+      "x_m": 7.0,
+      "y_m": -0.6,
+      "altura_m": 6.0,
+      "cor": "#cfe4ff",
+      "angulo_graus": 26,
+      "potencia_w": 750,
+      "dimmer": 0.6,
+      "foco_x_m": 6.0,
+      "foco_y_m": 4.5
+    },
+    {
+      "nome": "L1",
+      "tipo": "led",
+      "x_m": 1.0,
+      "y_m": 5.5,
+      "altura_m": 4.5,
+      "cor": "#ff5a7a",
+      "angulo_graus": 50,
+      "potencia_w": 180,
+      "dimmer": 1.0,
+      "foco_x_m": 3.0,
+      "foco_y_m": 3.5
+    },
+    {
+      "nome": "L2",
+      "tipo": "led",
+      "x_m": 9.0,
+      "y_m": 5.5,
+      "altura_m": 4.5,
+      "cor": "#4ab3ff",
+      "angulo_graus": 50,
+      "potencia_w": 180,
+      "dimmer": 1.0,
+      "foco_x_m": 7.0,
+      "foco_y_m": 3.5
+    },
+    {
+      "nome": "P1",
+      "tipo": "par",
+      "x_m": 5.0,
+      "y_m": 6.2,
+      "altura_m": 5.0,
+      "cor": "#b48cff",
+      "angulo_graus": 24,
+      "potencia_w": 500,
+      "dimmer": 0.7,
+      "foco_x_m": 5.0,
+      "foco_y_m": 2.0
+    }
+  ],
+  "cues": [
+    {
+      "numero": 1,
+      "nome": "Blackout",
+      "fade_s": 0,
+      "niveis": {}
+    },
+    {
+      "numero": 2,
+      "nome": "Abertura quente",
+      "fade_s": 5,
+      "niveis": {
+        "F1": 0.8,
+        "F2": 0.9,
+        "F3": 0.8
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "Diálogo frio",
+      "fade_s": 3,
+      "niveis": {
+        "E1": 0.7,
+        "E2": 0.7,
+        "F2": 0.3
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "Festa",
+      "fade_s": 2,
+      "niveis": {
+        "L1": 1,
+        "L2": 1,
+        "P1": 0.8,
+        "F2": 0.5
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "Finale geral",
+      "fade_s": 4,
+      "niveis": {
+        "F1": 1,
+        "F2": 1,
+        "F3": 1,
+        "E1": 0.8,
+        "E2": 0.8,
+        "L1": 0.6,
+        "L2": 0.6,
+        "P1": 0.9
+      }
+    }
+  ]
+}
